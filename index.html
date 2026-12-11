@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NEXORA STUDIO | Premium Web Design</title>
+
+<meta name="description" content="NEXORA STUDIO creates premium, modern and responsive websites for businesses and brands.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --bg: #080910;
+    --card: #11131e;
+    --purple: #9065ff;
+    --blue: #55c8ff;
+    --text: #ffffff;
+    --muted: #a0a1b2;
+    --border: rgba(255,255,255,0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+section {
+    padding: 100px 0;
+}
+
+.section-tag {
+    color: var(--purple);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.section-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.section-description {
+    color: var(--muted);
+    max-width: 600px;
+    line-height: 1.8;
+}
+
+/* NAVBAR */
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(8,9,16,0.85);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--purple);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    color: #c3c3d0;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--purple);
+}
+
+.nav-button {
+    background: linear-gradient(120deg,var(--purple),#6b8cff);
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 27px;
+    cursor: pointer;
+    background: none;
+    color: white;
+    border: none;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 120px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: var(--purple);
+    filter: blur(180px);
+    opacity: 0.18;
+    top: 10%;
+    right: -150px;
+}
+
+.hero-content {
+    max-width: 850px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-badge {
+    display: inline-block;
+    border: 1px solid rgba(144,101,255,0.4);
+    color: #c1aaff;
+    padding: 10px 17px;
+    border-radius: 30px;
+    font-size: 12px;
+    margin-bottom: 30px;
+    background: rgba(144,101,255,0.08);
+}
+
+.hero h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(48px, 8vw, 88px);
+    line-height: 1.05;
+    letter-spacing: -4px;
+    margin-bottom: 25px;
+}
+
+.gradient-text {
+    background: linear-gradient(100deg,#a78bff,#55c8ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 600px;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-primary {
+    background: linear-gradient(120deg,var(--purple),#647eff);
+    padding: 16px 28px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(144,101,255,0.3);
+}
+
+.btn-secondary {
+    border: 1px solid var(--border);
+    padding: 16px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    border-color: var(--purple);
+}
+
+/* STATS */
+
+.stats {
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 35px 0;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    text-align: center;
+    gap: 20px;
+}
+
+.stat h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.stat p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.about-image {
+    position: relative;
+}
+
+.about-image img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 1px solid var(--border);
+}
+
+.about-card {
+    position: absolute;
+    bottom: -25px;
+    right: -20px;
+    background: #171827;
+    border: 1px solid var(--border);
+    padding: 22px;
+    border-radius: 12px;
+    max-width: 190px;
+}
+
+.about-card h3 {
+    font-size: 30px;
+    color: var(--purple);
+}
+
+.about-card p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.about-text p {
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.about-points {
+    display: grid;
+    gap: 15px;
+}
+
+.about-point {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    color: #ddd;
+    font-size: 14px;
+}
+
+.check {
+    color: var(--purple);
+    font-size: 20px;
+}
+
+/* SERVICES */
+
+.services {
+    background: #0c0d16;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+    margin-top: 50px;
+}
+
+.service-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 32px;
+    border-radius: 15px;
+    transition: 0.35s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--purple);
+}
+
+.service-icon {
+    width: 55px;
+    height: 55px;
+    background: rgba(144,101,255,0.14);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.service-card h3 {
+    font-size: 20px;
+    margin-bottom: 14px;
+}
+
+.service-card p {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* PROJECTS */
+
+.projects-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 28px;
+    margin-top: 50px;
+}
+
+.project-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.35s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--purple);
+}
+
+.project-image {
+    height: 280px;
+    position: relative;
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.07);
+}
+
+.project-label {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    background: rgba(8,9,16,0.85);
+    padding: 8px 14px;
+    border-radius: 30px;
+    font-size: 11px;
+    color: #c5b2ff;
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+.project-info {
+    padding: 25px;
+}
+
+.project-info h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.project-link {
+    display: inline-block;
+    color: var(--purple);
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 18px;
+}
+
+/* PROCESS */
+
+.process {
+    background: #0c0d16;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.process-card {
+    border-top: 2px solid var(--purple);
+    padding-top: 25px;
+}
+
+.process-number {
+    color: var(--purple);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.process-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.process-card p {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+/* CTA */
+
+.cta-box {
+    background: linear-gradient(120deg,#38246e,#182f55);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 22px;
+    padding: 70px 35px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-box h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(30px,5vw,48px);
+    margin-bottom: 20px;
+}
+
+.cta-box p {
+    color: #d2d1e2;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+}
+
+/* CONTACT */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-top: 45px;
+}
+
+.contact-details p {
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.contact-item {
+    margin-bottom: 22px;
+}
+
+.contact-item span {
+    display: block;
+    color: var(--purple);
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+.contact-item strong {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.contact-form {
+    background: var(--card);
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    background: #090a12;
+    border: 1px solid var(--border);
+    padding: 15px;
+    margin-bottom: 16px;
+    color: white;
+    border-radius: 7px;
+    outline: none;
+    font-family: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--purple);
+}
+
+.contact-form textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid var(--border);
+    padding: 35px 0;
+    text-align: center;
+}
+
+footer p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+footer strong {
+    color: var(--purple);
+}
+
+/* ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.7s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+
+    .nav-links {
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: #10111b;
+        flex-direction: column;
+        padding: 30px;
+        gap: 25px;
+        display: none;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .about-image img {
+        height: 350px;
+    }
+}
+
+@media(max-width: 600px) {
+
+    section {
+        padding: 75px 0;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .services-grid,
+    .projects-grid,
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-image {
+        height: 230px;
+    }
+
+    .about-card {
+        right: 10px;
+    }
+
+    .cta-box {
+        padding: 50px 20px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+<div class="container navbar">
+
+<a href="#home" class="logo">NEXORA<span>.</span></a>
+
+<nav class="nav-links" id="navLinks">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<a href="#contact" class="nav-button">Let's Talk ↗</a>
+
+<button class="menu-btn" id="menuBtn">☰</button>
+
+</div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+<div class="container">
+
+<div class="hero-content">
+
+<div class="hero-badge">
+✦ DIGITAL DESIGN & DEVELOPMENT STUDIO
+</div>
+
+<h1>
+We Build <br>
+<span class="gradient-text">Digital Experiences</span>
+That Matter.
+</h1>
+
+<p>
+We create modern, premium and high-performing websites
+that help businesses build trust, attract customers
+and grow their digital presence.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#projects" class="btn-primary">
+Explore Our Work ↗
+</a>
+
+<a href="#contact" class="btn-secondary">
+Start a Project
+</a>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- STATS -->
+
+<div class="stats">
+<div class="container stats-grid">
+
+<div class="stat">
+<h3>100%</h3>
+<p>Responsive Design</p>
+</div>
+
+<div class="stat">
+<h3>24/7</h3>
+<p>Online Presence</p>
+</div>
+
+<div class="stat">
+<h3>100%</h3>
+<p>Creative Solutions</p>
+</div>
+
+</div>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+<div class="container about-grid">
+
+<div class="about-image reveal">
+
+<img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1000" alt="Modern creative workspace">
+
+<div class="about-card">
+<h3>Creative</h3>
+<p>Ideas transformed into digital experiences.</p>
+</div>
+
+</div>
+
+<div class="about-text reveal">
+
+<div class="section-tag">ABOUT NEXORA</div>
+
+<h2 class="section-title">
+Turning Ideas Into
+<span class="gradient-text">Digital Reality.</span>
+</h2>
+
+<p>
+NEXORA STUDIO is a creative web design and development
+studio focused on building beautiful and functional
+digital experiences for modern businesses.
+</p>
+
+<p>
+From business websites to online stores, we combine
+creative design, modern technology and user-focused
+experiences to help brands stand out online.
+</p>
+
+<div class="about-points">
+
+<div class="about-point">
+<span class="check">✓</span>
+Modern & Premium Designs
+</div>
+
+<div class="about-point">
+<span class="check">✓</span>
+Mobile-Friendly Experiences
+</div>
+
+<div class="about-point">
+<span class="check">✓</span>
+User-Focused Development
+</div>
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+<div class="container">
+
+<div class="section-tag">WHAT WE DO</div>
+
+<h2 class="section-title">
+Our <span class="gradient-text">Services</span>
+</h2>
+
+<p class="section-description">
+Digital solutions designed to help your business
+grow, connect and succeed online.
+</p>
+
+<div class="services-grid">
+
+<div class="service-card reveal">
+<div class="service-icon">✦</div>
+<h3>Website Design</h3>
+<p>
+Beautiful and modern website interfaces
+designed to represent your brand professionally.
+</p>
+</div>
+
+<div class="service-card reveal">
+<div class="service-icon">⌘</div>
+<h3>Web Development</h3>
+<p>
+Fast, functional and responsive websites
+built with modern web technologies.
+</p>
+</div>
+
+<div class="service-card reveal">
+<div class="service-icon">🛍</div>
+<h3>E-Commerce Stores</h3>
+<p>
+Online stores that help businesses display
+products and connect with customers.
+</p>
+</div>
+
+<div class="service-card reveal">
+<div class="service-icon">📱</div>
+<h3>Responsive Design</h3>
+<p>
+Websites optimized to work smoothly
+on smartphones, tablets and computers.
+</p>
+</div>
+
+<div class="service-card reveal">
+<div class="service-icon">⚡</div>
+<h3>Website Optimization</h3>
+<p>
+Improve website performance, usability
+and the overall user experience.
+</p>
+</div>
+
+<div class="service-card reveal">
+<div class="service-icon">🎨</div>
+<h3>Brand Experience</h3>
+<p>
+Consistent visual experiences that
+make your business more recognizable.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+<div class="container">
+
+<div class="projects-header">
+
+<div>
+<div class="section-tag">SELECTED WORK</div>
+
+<h2 class="section-title">
+Featured <span class="gradient-text">Projects</span>
+</h2>
+
+<p class="section-description">
+Explore some of our sample website concepts
+created for different business industries.
+</p>
+</div>
+
+</div>
+
+<div class="projects-grid">
+
+<div class="project-card reveal">
+<div class="project-image">
+<img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1000" alt="Coffee shop website concept">
+<div class="project-label">COFFEE SHOP</div>
+</div>
+<div class="project-info">
+<h3>Modern Coffee Experience</h3>
+<p>A stylish coffee shop website concept with a premium visual identity.</p>
+<a href="#contact" class="project-link">Discuss a Similar Project ↗</a>
+</div>
+</div>
+
+<div class="project-card reveal">
+<div class="project-image">
+<img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1000" alt="Fashion store website concept">
+<div class="project-label">FASHION</div>
+</div>
+<div class="project-info">
+<h3>Fashion Store</h3>
+<p>A modern online fashion store concept with elegant product presentation.</p>
+<a href="#contact" class="project-link">Discuss a Similar Project ↗</a>
+</div>
+</div>
+
+<div class="project-card reveal">
+<div class="project-image">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000" alt="Real estate website concept">
+<div class="project-label">REAL ESTATE</div>
+</div>
+<div class="project-info">
+<h3>Luxury Real Estate</h3>
+<p>An elegant real estate website concept for showcasing premium properties.</p>
+<a href="#contact" class="project-link">Discuss a Similar Project ↗</a>
+</div>
+</div>
+
+<div class="project-card reveal">
+<div class="project-image">
+<img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1000" alt="Electronics website concept">
+<div class="project-label">ELECTRONICS</div>
+</div>
+<div class="project-info">
+<h3>Electronics Store</h3>
+<p>A clean e-commerce concept for displaying electronics and modern technology.</p>
+<a href="#contact" class="project-link">Discuss a Similar Project ↗</a>
+</div>
+</div>
+
+<div class="project-card reveal">
+<div class="project-image">
+<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1000" alt="Sports store website concept">
+<div class="project-label">SPORTS</div>
+</div>
+<div class="project-info">
+<h3>Sports Store</h3>
+<p>A powerful sports website concept for clothing, equipment and accessories.</p>
+<a href="#contact" class="project-link">Discuss a Similar Project ↗</a>
+</div>
+</div>
+
+<div class="project-card reveal">
+<div class="project-image">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1000" alt="Restaurant website concept">
+<div class="project-label">RESTAURANT</div>
+</div>
+<div class="project-info">
+<h3>Restaurant Experience</h3>
+<p>A beautiful restaurant website concept with a focus on brand presentation.</p>
+<a href="#contact" class="project-link">Discuss a Similar Project ↗</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PROCESS -->
+
+<section class="process">
+<div class="container">
+
+<div class="section-tag">HOW WE WORK</div>
+
+<h2 class="section-title">
+Our Working <span class="gradient-text">Process</span>
+</h2>
+
+<p class="section-description">
+A simple and organized process from the first idea to the final website.
+</p>
+
+<div class="process-grid">
+
+<div class="process-card reveal">
+<div class="process-number">01</div>
+<h3>Discovery</h3>
+<p>We understand your business, goals and project requirements.</p>
+</div>
+
+<div class="process-card reveal">
+<div class="process-number">02</div>
+<h3>Design</h3>
+<p>We create a visual direction that represents your brand.</p>
+</div>
+
+<div class="process-card reveal">
+<div class="process-number">03</div>
+<h3>Development</h3>
+<p>We turn the approved design into a functional website.</p>
+</div>
+
+<div class="process-card reveal">
+<div class="process-number">04</div>
+<h3>Launch</h3>
+<p>We prepare your website for its online launch.</p>
+</div>
+
+</div>
+</div>
+</section>
+<!-- CALL TO ACTION -->
+
+<section>
+<div class="container">
+
+<div class="cta-box reveal">
+
+<h2>
+Ready To Build Something
+<span class="gradient-text">Amazing?</span>
+</h2>
+
+<p>
+Let's create a professional website that gives your business
+the digital presence it deserves.
+</p>
+
+<a href="#contact" class="btn-primary">
+Let's Work Together ↗
+</a>
+
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+<div class="container">
+
+<div class="section-tag">GET IN TOUCH</div>
+
+<h2 class="section-title">
+Let's Start Your <span class="gradient-text">Project</span>
+</h2>
+
+<p class="section-description">
+Have an idea? Tell us about your project and let's make it happen.
+</p>
+
+<div class="contact-grid">
+
+<div class="contact-details">
+
+<p>
+We would love to hear about your business
+and discuss how we can help you grow online.
+</p>
+
+<div class="contact-item">
+<span>EMAIL</span>
+<strong>hello@nexorastudio.com</strong>
+</div>
+
+<div class="contact-item">
+<span>LOCATION</span>
+<strong>Available Worldwide</strong>
+</div>
+
+<div class="contact-item">
+<span>WORKING HOURS</span>
+<strong>Monday – Saturday</strong>
+</div>
+
+</div>
+
+<form class="contact-form" id="contactForm">
+
+<input type="text" id="name" placeholder="Your Name" required>
+
+<input type="email" id="email" placeholder="Your Email" required>
+
+<input type="text" id="subject" placeholder="Project Type" required>
+
+<textarea id="message" placeholder="Tell us about your project..." required></textarea>
+
+<button type="submit" class="btn-primary">
+Send Message ↗
+</button>
+
+</form>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+<a href="#home" class="logo">NEXORA<span>.</span></a>
+
+<p style="margin-top:15px;">
+Creative Design. Smart Development. Digital Growth.
+</p>
+
+<p style="margin-top:20px;">
+© <span id="year"></span> NEXORA STUDIO. All Rights Reserved.
+</p>
+
+</div>
+</footer>
+
+<script>
+
+// MOBILE MENU
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+    navLinks.classList.toggle("active");
+});
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        navLinks.classList.remove("active");
+    });
+});
+
+// SCROLL ANIMATION
+
+const observer = new IntersectionObserver(function(entries) {
+
+    entries.forEach(function(entry) {
+
+        if(entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+
+    });
+
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(function(element) {
+    observer.observe(element);
+});
+
+// CURRENT YEAR
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// CONTACT FORM
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const subject = document.getElementById("subject").value;
+    const message = document.getElementById("message").value;
+
+    const whatsappNumber = "967XXXXXXXXX";
+
+    const text =
+        "Hello NEXORA STUDIO!" +
+        "\nName: " + name +
+        "\nEmail: " + email +
+        "\nProject: " + subject +
+        "\nMessage: " + message;
+
+    const url =
+        "https://wa.me/" + whatsappNumber +
+        "?text=" + encodeURIComponent(text);
+
+    window.open(url, "_blank");
+
+});
+
+</script>
+
+</body>
+</html>
